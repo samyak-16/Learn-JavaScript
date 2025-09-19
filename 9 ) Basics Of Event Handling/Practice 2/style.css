@@ -1,0 +1,7 @@
+.blurred-image {
+    filter: blur(5px);
+}
+
+.imagecontainer{
+    padding: 50px;
+} 

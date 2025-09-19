@@ -1,0 +1,13 @@
+const arr = {
+    name:"samyak",
+    midname:"Raj",
+    last_name:"Subedi"
+};
+
+Object.freeze(arr)
+arr.haha = "Fuck Youuuu"
+
+console.log(arr); // While doing so , we can freeze the 1st key value , but this is shallow , meaning that we can still change the nested key values .
+
+// For protecting this we can create our own function : -  -- Deep Freeze 
+console.log(Object.isFrozen())

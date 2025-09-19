@@ -1,0 +1,50 @@
+Here are some JavaScript practice questions related to DOM manipulation and other JS concepts:
+
+Change Text Content
+
+Create a button that, when clicked, changes the text of a paragraph with the id text. The initial text should be "Hello, World!" and change to "Text has been changed!" when the button is clicked.
+
+
+Event Listener on Multiple Elements
+
+Create a list of items (<ul> with multiple <li> elements). Add an event listener to each <li> so that when an item is clicked, the background color of that item changes to red.
+
+
+Toggle Visibility
+
+Create a button that toggles the visibility of a div with the class content. Initially, the content should be visible. When clicked, the button should hide it, and when clicked again, it should be shown.
+
+
+Create and Append Elements
+
+Create a function that dynamically adds a new list item to an existing list (<ul>) when a button is clicked. The new list item should contain the text "New Item".
+
+
+Modify CSS Styles
+
+Create a button that changes the color of a div with the class box to blue when clicked.
+
+
+Change Attributes
+
+Write a function that changes the src attribute of an image with the id image when a button is clicked. Set the new source to a different image URL.
+
+
+Form Validation
+
+Create a form with an input field for an email address and a submit button. When the submit button is clicked, check if the email address is valid (use a basic regex pattern). If it’s valid, display a success message, otherwise show an error message.
+
+
+Count Clicks
+
+Create a button that counts how many times it has been clicked and displays the count next to it.
+
+
+Add and Remove Classes
+
+Create a button that, when clicked, adds a class active to a div with the class box. When clicked again, remove the class active.
+
+
+Input Change Detection
+
+Create an input field and a paragraph that displays the current value of the input field as the user types.

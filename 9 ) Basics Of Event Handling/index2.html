@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mouse Events</title>
+
+</head>
+<body>
+    <!-- <button onclick="handleDoubleClick()">Click Me</button> -->
+    <button id="my-button"> Event handling with Mouse </button>
+    <button id="my-next"> Event handling with Keyboard </button>
+</body>
+<script>
+
+//Adding A function inside an attribute 
+    // function handleDoubleClick() {
+    //     console.log("You double-clicked the button!");
+    //     alert("Double-click detected!");
+    // }
+
+    // Second Method 
+
+    // document.getElementById("my-button").onclick = function (){ 
+    //     console.log("Clicked");
+    //     alert("You clicked it brother :) ")
+        
+    // }
+
+
+
+    //3rd Process 
+
+    function clickHandle() {
+        console.log(" checking if the function handles when -  Clicked");
+        
+    }
+
+    const button = document.getElementById("my-next");
+    console.log(button);
+    button.addEventListener("click",clickHandle)
+
+    button.removeEventListener("click",clickHandle );
+
+
+    
+
+
+
+</script>
+</html>
